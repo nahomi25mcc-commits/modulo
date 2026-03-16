@@ -1,0 +1,14 @@
+/* Estilo para que todos los productos cambien igual */
+.caja-producto {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+/* Clases manuales para el footer */
+.izq { text-align: left; }
+.cen { text-align: center; }
+.der { text-align: right; }

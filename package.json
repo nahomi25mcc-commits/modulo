@@ -1,0 +1,14 @@
+{
+  "name": "proyecto-modulo-nahomi",
+  "version": "1.0.0",
+  "description": "mi tarea del modulo 1 con bootstrap",
+  "main": "index.html",
+  "scripts": {
+    "dev": "lite-server"
+  },
+  "author": "Nahomi McCarthy",
+  "license": "ISC",
+  "devDependencies": {
+    "lite-server": "^2.6.1"
+  }
+}
